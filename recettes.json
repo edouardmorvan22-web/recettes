@@ -1,4 +1,20 @@
 [
- {"titre":"Cookies à la banane","fichier":"Cookies_banane.html","categorie":"Dessert","emoji":"🍪"},
- {"titre":"Cookies banane et flocons d’avoine","fichier":"Cookies_banane_flocons_avoine.html","categorie":"Dessert","emoji":"🍪"}
+  {
+    "titre": "Cookies à la banane",
+    "fichier": "Cookies_banane.html",
+    "categorie": "Dessert",
+    "emoji": "🍪"
+  },
+  {
+    "titre": "Cookies banane et flocons d’avoine",
+    "fichier": "Cookies_banane_flocons_avoine.html",
+    "categorie": "Dessert",
+    "emoji": "🍪"
+  },
+  {
+    "titre": "Patatas bravas Air Fryer",
+    "fichier": "Patatas_bravas_Air_Fryer.html",
+    "categorie": "Accompagnement",
+    "emoji": "🥔"
+  }
 ]
