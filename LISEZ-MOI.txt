@@ -1,11 +1,19 @@
-MES RECETTES – PWA version 2 : catalogue automatique
+MES RECETTES PWA — VERSION 3
 
-Décompresser l'archive, puis ajouter index.html, manifest.webmanifest, pwa.js, sw.js, recettes.json et le dossier icons à la racine du dépôt recettes (branche main). Ne pas supprimer les recettes HTML existantes. Si tu as déjà installé le pack précédent, remplacer uniquement les fichiers du pack. LISEZ-MOI.txt n'a pas besoin d'être publié.
+Cette version apporte un design plus moderne :
+- palette bleu nuit / indigo
+- cartes plus épurées
+- icône mise à jour
+- catalogue automatique des recettes GitHub
 
-Après publication GitHub Pages, ouvrir https://edouardmorvan22-web.github.io/recettes/ dans Chrome sur Android. Menu ⋮ > Installer l'application / Ajouter à l'écran d'accueil.
+Installation :
+1. Décompressez ce dossier.
+2. Ajoutez tous les fichiers et le dossier icons à la racine du dépôt GitHub recettes.
+3. Validez les changements (Commit changes).
+4. Ouvrez ensuite https://edouardmorvan22-web.github.io/recettes/ dans Chrome.
+5. Sur Android : menu ⋮ puis « Installer l’application ».
 
-AJOUT DE RECETTES : publier simplement le fichier .html (ou .htm) à la racine du dépôt. Le catalogue se synchronise à l'ouverture, au retour en ligne et au retour au premier plan après deux minutes, ou via Actualiser les recettes. Le titre H1 ou title de la page est utilisé. Les pages index, 404, offline et accueil sont exclues. Une page en attente de publication sera retentée lors de la prochaine actualisation. Les suppressions sont prises en compte lors d'une synchronisation réussie. Ne plus modifier recettes.json : il sert de secours avant la première synchronisation. Les nouvelles recettes reçoivent la catégorie Recette par défaut.
-
-HORS CONNEXION : cliquer sur Enregistrer les recettes hors connexion après l'actualisation. Tester en mode avion. Les images et autres ressources externes ne sont pas automatiquement téléchargées. Le catalogue synchronisé est conservé dans le navigateur. Les recettes restent accessibles via leur URL d'origine et donc via MyRecipe Box si celui-ci reconnaît leur format.
-
-Cette version utilise l'API GitHub publique sans jeton (limite habituelle : 60 requêtes par heure et par IP). Elle ne fonctionne pas avec un dépôt privé sans adaptation. Si GitHub est indisponible, le dernier catalogue reste visible. Aucun serveur local nécessaire. L'application suppose que les fichiers HTML de recette sont à la racine du dépôt main et qu'aucune autre page HTML n'y est ajoutée, sauf les pages exclues. L'installation réelle Android et la publication doivent être vérifiées après import.
+Important :
+- Les recettes HTML doivent rester à la racine du dépôt.
+- Le mode hors connexion conserve le dernier catalogue synchronisé.
+- Aucun secret ni clé API ne doit être placé dans ces fichiers statiques.
