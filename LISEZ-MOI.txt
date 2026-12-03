@@ -1,7 +1,19 @@
-MES RECETTES — VERSION 4
+MES RECETTES — PWA VERSION 5
 
-Décompresser l’archive et envoyer les fichiers et le dossier icons à la racine du dépôt recettes, en remplaçant les fichiers PWA existants. Ne supprimer aucune recette HTML. Les anciennes icônes peuvent rester dans le dépôt.
+Installation / mise à jour :
+1. Décompresser le ZIP. Ajouter son contenu (dont style.css et le dossier icons) à la racine du dépôt GitHub recettes. Remplacer les fichiers PWA existants, sans effacer les recettes HTML.
+2. Commit changes. Attendre la publication GitHub Pages et ouvrir https://edouardmorvan22-web.github.io/recettes/ dans Chrome.
+3. Vérifier « Version 5 » en bas de l'accueil. Fermer puis rouvrir l'application si nécessaire. Éviter de supprimer les données de navigation : favoris, courses et menus sont stockés localement.
 
-Après publication : ouvrir https://edouardmorvan22-web.github.io/recettes/ dans Chrome et vérifier Version 4 en bas. Fermer puis rouvrir l’application. Si l’ancienne icône persiste, laisser Android appliquer la mise à jour ou désinstaller uniquement la PWA et la réinstaller depuis Chrome (risque de perdre les données locales et favoris ; éviter d’effacer les données du site).
+Fonctions :
+- Catalogue automatique : fichiers HTML de la racine du dépôt public (branche main). Aucun jeton. L'API GitHub publique impose des limites de requêtes ; en cas d'échec, le catalogue enregistré reste accessible.
+- Tri A-Z/Z-A, recherche titre/ingrédients, favoris, catégories, cuisson, diététique, choix au hasard, thème sombre.
+- Lecture des données Schema.org Recipe dans chaque HTML. Repli sur titres et listes visibles si possible. Les catégories et modes de cuisson peuvent être approximatifs ; les filtres diététiques reprennent des mentions présentes dans le document, sans validation nutritionnelle. Aucune classification diététique si non mentionnée.
+- Miniatures issues des images présentes dans les recettes ; pictogramme si aucune image détectée. Certaines images externes nécessitent Internet.
+- Ingrédients et rendement : le bouton « Ingrédients & portions » recalcule les quantités numériques simples. Une recette de 6 cookies est comptée en cookies, pas en personnes. Rendement absent ou ambigu = quantités originales. Les lignes difficiles à convertir sont signalées ; vérifier les arrondis, unités et quantités secondaires. Ne modifie pas les pages originales.
+- Courses : sélection d'ingrédients, ajout manuel, cases à cocher, suppression, copie. Les lignes restent distinctes, y compris les doublons, pour éviter de fusionner des unités incompatibles.
+- Menus : choix des recettes midi/soir pour chaque semaine et des rendements ; export des ingrédients vers les courses. Cliquer deux fois ajoute deux fois les lignes. Les menus ne sont pas générés par une IA.
+- Données personnelles (favoris, courses, menus, thème) stockées sur l'appareil, sans synchronisation PC/téléphone ; les anciens favoris et le tri v4 sont conservés si le stockage du navigateur reste intact.
+- Hors connexion : bouton d'enregistrement des pages ; les images/scripts externes et ressources non détectées peuvent nécessiter Internet. Les recettes restent indépendantes et conservent leur propre présentation.
 
-Tri A-Z ou Z-A, favoris locaux, filtre favoris et compteur. Le catalogue automatique reste identique : ajouter les recettes HTML à la racine du dépôt public. L’enregistrement hors connexion des recettes reste disponible. Les ressources externes non mises en cache peuvent nécessiter Internet.
+Vérifications : syntaxe JavaScript et tests unitaires des conversions, catégories, rendement et détection de données. Le test Chromium intégré a été bloqué par une politique de navigation de l'environnement ; installation réelle et parcours complet à valider après publication.
