@@ -1,0 +1,11 @@
+MES RECETTES – installation PWA sur GitHub Pages
+
+Décompresser l'archive, puis ajouter les fichiers index.html, manifest.webmanifest, pwa.js, sw.js, recettes.json et le dossier icons à la racine du dépôt recettes (branche main). Ne pas supprimer les recettes existantes. Ce pack est prévu pour un dépôt sans index.html existant : si un tel fichier apparaît, vérifier avant de l'écraser. Ne pas importer le fichier LISEZ-MOI.txt si inutile.
+
+Après publication GitHub Pages, ouvrir https://edouardmorvan22-web.github.io/recettes/index.html dans Chrome sur Android. Menu ⋮ > Installer l'application / Ajouter à l'écran d'accueil. Si le bouton Installer apparaît sur la page, il peut aussi être utilisé.
+
+Pour le mode hors connexion : ouvrir l'accueil en ligne, puis cliquer sur Enregistrer les recettes hors connexion. Tester en mode avion. Les images ou autres fichiers externes ne sont pas automatiquement téléchargés ; les fichiers intégrés directement dans le HTML le sont. Les pages existantes ne sont pas modifiées. Le bouton retour Android permet de revenir à l'accueil.
+
+Pour ajouter une recette, publier son fichier HTML et ajouter une entrée dans recettes.json en respectant le nom exact. Le catalogue se recharge sur le réseau lorsqu'il est disponible. Les recettes restent accessibles via leur URL d'origine et donc via MyRecipe Box si celui-ci reconnaît leur format.
+
+Ce pack ne contient pas les recettes existantes et ne nécessite ni serveur local ni API. Il est destiné à un site public. Les tests sur le vrai GitHub Pages et Android sont à effectuer après publication.
